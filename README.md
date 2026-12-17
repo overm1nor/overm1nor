@@ -1,16 +1,13 @@
-## Hi there 👋
+<a href="https://overm1nor.github.io/ritm/demo/">
+  <img src="assets/minor-ritm-cover.png" width="1000" alt="MINOR · РИТМ. Справа — иллюстрация экрана расписания на вымышленных данных.">
+</a>
 
-<!--
-**overm1nor/overm1nor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Привет, я Minor
 
-Here are some ideas to get you started:
+Делаю **РИТМ** — независимый Android-дневник для студентов колледжа. Собираю расписание, оценки и практику в одном приложении, а Ритмик и темы помогают настроить его под себя.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### РИТМ · от двух студентов студентам
+
+**[Попробовать веб-демо](https://overm1nor.github.io/ritm/demo/)** · [Сайт проекта](https://overm1nor.github.io/ritm/) · [Репозиторий](https://github.com/overm1nor/ritm)
+
+В открытом репозитории — сайт и веб-демо на вымышленных данных. Исходники Android-приложения и APK там не публикуются.
